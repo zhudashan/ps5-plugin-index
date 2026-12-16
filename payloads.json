@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads Index (zhudashan)",
   "icons_url": "icons.json",
-  "updated_at": "2026-12-17T06:05:28+08:00",
+  "updated_at": "2026-12-17T06:07:18+08:00",
   "payloads": [
     {
       "id": "kstuff-ng",
@@ -90,17 +90,16 @@
     {
       "id": "ps5-web-file-manager",
       "name": "ps5-web-file-manager",
-      "filename": "ps5-web-file-manager_v1.17.elf",
-      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+      "filename": "ps5-web-file-manager_v1.16.elf",
+      "url": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
       "source": "https://github.com/owendswang/ps5-web-file-manager/releases",
-      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.17/web-file-mgr-v1.17.elf",
+      "source_direct": "https://github.com/owendswang/ps5-web-file-manager/releases/download/v1.16/web-file-mgr-v1.16.elf",
       "description": "A file manager for PS5 with a web UI",
-      "last_update": "2026-12-16 18:42",
-      "version": "v1.17",
+      "last_update": "2026-12-09",
+      "version": "v1.16",
       "category": "Files & Saves",
-      "checksum": "0f15a7c4599b95f9e587ed72453b05dec117187dd6f2724c913d58050f2b0b06",
-      "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd",
-      "feed": "github"
+      "checksum": "ffbcb33767ff746a6a756b2b2835b27b08e58678b054cab6f46fcb0769f15471",
+      "icon_key": "913addf010d2f20c451b452813163931b4635f45c3a0606120f15f22df6314dd"
     },
     {
       "id": "neoenabler",
@@ -594,206 +593,11 @@
       "category": "System & Jailbreak",
       "checksum": "4845cac45095361b8983b14d6690622183b0dcfbf6d7fda16e161aa91ff0531e",
       "icon_key": "6f211e808fe2ea7408186264fe3c7afe5f0d69b236bcb7d697f2ca48a8ddebcd"
-    },
-    {
-      "name": "Date/Time Sync",
-      "filename": "date-time-sync_v1.0.0.elf",
-      "url": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
-      "checksum": "91806229803845930b2173174e1afeadf509e4c171f6396788f929558fad6849",
-      "source_direct": "https://github.com/kerrdec97/ps5-date-time-sync/releases/download/v1.0.0/ps5-date-time-sync.elf",
-      "feed": "github",
-      "version": "v1.0.0",
-      "last_update": "2026-08-24 14:44",
-      "source": "https://github.com/kerrdec97/ps5-date-time-sync/releases",
-      "description": "无外网时同步系统时间（越狱环境常需要）。",
-      "id": "date-time-sync",
-      "category": "System",
-      "icon_key": "0dd16a96b5d67ffa328df5e08c4ca2ce78c5d5e634975930980193fb7c6174aa"
-    },
-    {
-      "name": "Linux Loader",
-      "filename": "linux-loader_v2.5.elf",
-      "url": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
-      "checksum": "9fc48733077145d1d204a4c9cdb879baaab1e711a604dd73af0dd4a807d6bc49",
-      "source_direct": "https://github.com/ps5-linux/ps5-linux-loader/releases/download/v2.5/ps5-linux-loader.elf",
-      "feed": "github",
-      "version": "v2.5",
-      "last_update": "2026-09-05 08:40",
-      "source": "https://github.com/ps5-linux/ps5-linux-loader/releases",
-      "description": "加载 PS5 Linux 引导。",
-      "id": "linux-loader",
-      "category": "System",
-      "icon_key": "b3d73d513d62b4d6c880873e46cbea07b977c9bc03295c7e3a31e091fda7a8f7"
-    },
-    {
-      "name": "Exporter",
-      "filename": "exporter_v0.3.2.elf",
-      "url": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf",
-      "checksum": "89f73c67fd9e3ed0c8239bafb9aac89e3c4e3359ed07a5ae8595e44e7883b131",
-      "source_direct": "https://github.com/Marice/ps5-exporter/releases/download/v0.3.2/ps5-exporter.elf",
-      "feed": "github",
-      "version": "v0.3.2",
-      "last_update": "2026-12-09 08:00",
-      "source": "https://github.com/Marice/ps5-exporter/releases",
-      "description": "导出系统信息/注册表等诊断数据。",
-      "id": "exporter",
-      "category": "System",
-      "icon_key": "6625b3ac7758d58db0a59eb72c12909b0555c05d3fa59630b89fb1448f455c43"
-    },
-    {
-      "name": "WebKit Autoloader Installer",
-      "filename": "webkit-autoloader-installer_v0.9.0.elf",
-      "url": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
-      "checksum": "64a06c787918d2eb8822545e98a8a187dee3e3a21d5e2485c30512719300fdbe",
-      "source_direct": "https://github.com/itsPLK/ps5-webkit-autoloader/releases/download/v0.9.0/webkit-autoloader-installer_v0.9.0.elf",
-      "feed": "github",
-      "version": "v0.9.0",
-      "last_update": "2026-12-07 17:53",
-      "source": "https://github.com/itsPLK/ps5-webkit-autoloader/releases",
-      "description": "把离线站点正式写进主机并重建主界面图标（越狱后再跑一次更稳）。",
-      "id": "webkit-installer",
-      "category": "Loader",
-      "icon_key": "cf0638e2449462e5df0467fbebb46f4404b66374650ce0dec4457408252815c7"
-    },
-    {
-      "name": "tom-ps5-usbnet",
-      "filename": "tom-ps5-usbnet_v0.5.1.elf",
-      "url": "https://github.com/wujiezero/tom-ps5-usbnet/releases/download/v0.5.1/tom-ps5-usbnet.elf",
-      "checksum": "6fbd89f7fc693efe0c7a1d05b1bcfc7b74d3ecac0353feaf7be4a13b894d050f",
-      "source_direct": "https://github.com/wujiezero/tom-ps5-usbnet/releases/download/v0.5.1/tom-ps5-usbnet.elf",
-      "feed": "github",
-      "version": "v0.5.1",
-      "last_update": "2026-12-14 09:25",
-      "source": "https://github.com/wujiezero/tom-ps5-usbnet/releases",
-      "description": "PS5 USB 2.5G 网卡驱动与高速 HTTP 文件/管理服务（支持硬件遥测、PKG 安装、游戏注册、免 PIN 配对与离线激活/假登录 PSN）。",
-      "id": "tom-ps5-usbnet",
-      "category": "Networking",
-      "icon_key": "4264ae984daa073b4a8d4165e4452d8f840e64f764e15fba42957df1df11a061"
-    },
-    {
-      "name": "ViceTuner",
-      "filename": "vicetuner_v2.4.0.elf",
-      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
-      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
-      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
-      "feed": "github",
-      "version": "v2.4.0",
-      "last_update": "2026-12-16 10:12",
-      "source": "https://github.com/HSgod/ViceTuner/releases",
-      "description": "GTA6 解锁 FPS/帧生成/VRR LFC（ViceTuner）。",
-      "id": "vice-tuner",
-      "category": "Games",
-      "icon_key": "9efb4b7f846f6c6f0e115ce8a9770538ff9920b9cbb781a0001a2ebdf807d018"
-    },
-    {
-      "name": "PS5 Account Tools",
-      "filename": "ps5-account-tools_v1.2.elf",
-      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.2/ps5-account-tools-v1.2.elf",
-      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a",
-      "source_direct": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.2/ps5-account-tools-v1.2.elf",
-      "feed": "github",
-      "version": "v1.2",
-      "last_update": "2026-09-19 15:29",
-      "source": "https://github.com/MangoScango/ps5-account-tools/releases",
-      "description": "离线激活插件（PS5 账号工具）。",
-      "id": "ps5-account-tools",
-      "category": "System",
-      "icon_key": "80ef8a1f90baea5cc88589543eae3e98f178408d8b4df212d283b007ddf71fd9"
-    },
-    {
-      "name": "YouTube Update Blocker",
-      "filename": "youtube-update-blocker_v1.0.elf",
-      "url": "https://github.com/Forte500/ps5-youtube-update-blocker/releases/download/v1.0/youtube-update-blocker.elf",
-      "checksum": "482bfa89f67030b8bfa600df14d6925848fdc1aa76777d49d0cb36462005cee8",
-      "source_direct": "https://github.com/Forte500/ps5-youtube-update-blocker/releases/download/v1.0/youtube-update-blocker.elf",
-      "feed": "github",
-      "version": "v1.0",
-      "last_update": "2026-11-01 20:48",
-      "source": "https://github.com/Forte500/ps5-youtube-update-blocker/releases",
-      "description": "YouTube 更新阻断器，加载后版本号显示 999。",
-      "id": "youtube-update-blocker",
-      "category": "System",
-      "icon_key": "c26f15042278e695e414ba47fd6df11221e2d5054715e58be15dd99e5624586d"
-    },
-    {
-      "name": "Kraken Mount",
-      "filename": "kraken-mount_v0.5.1.elf",
-      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
-      "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
-      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
-      "feed": "github",
-      "version": "v0.5.1",
-      "last_update": "2026-12-14 15:24",
-      "source": "https://github.com/quer3q/kraken-mount/releases",
-      "description": "极简 PS5 游戏挂载：支持 FPKG (.pkg)、文件夹、zstd/LZ4 压缩包。",
-      "id": "kraken-mount",
-      "category": "Games",
-      "icon_key": "c2c9737f849e68cdfc768640bdcb05a678c8db6ad8129460f1522add90ca4a2a"
-    },
-    {
-      "name": "Kraken Mount MOD",
-      "filename": "kraken-mount-mod_0.5.1.elf",
-      "url": "https://github.com/ModGames444/kraken-mount-MOD/releases/download/0.5.1/kraken-mount.MOD.0.5.1.elf",
-      "checksum": "c32ac44d1fb3a55074165b79767394d64e846c8cad31f46959bc8ca4d0a4d8cc",
-      "source_direct": "https://github.com/ModGames444/kraken-mount-MOD/releases/download/0.5.1/kraken-mount.MOD.0.5.1.elf",
-      "feed": "github",
-      "version": "0.5.1",
-      "last_update": "2026-12-15 01:52",
-      "source": "https://github.com/ModGames444/kraken-mount-MOD/releases",
-      "description": "Kraken Mount 改进版：含文件管理器、遥测与 ampr-emu-ng 0.5.7。",
-      "id": "kraken-mount-mod",
-      "category": "Games",
-      "icon_key": "2640b18136f3d55b7e75bb545dc1c88607a5d97b450470d4db40d9d6df1e3d42"
-    },
-    {
-      "name": "GT7 Patcher",
-      "filename": "gt7-patcher_0.41.elf",
-      "url": "https://github.com/jimnastic89/gt7patcher/releases/download/0.41/gt7patcher.elf",
-      "checksum": "4f9902f4bda459b782b6bcd82b0232f36996dfa2f9b8c8d1d1d81edccaa97d6f",
-      "source_direct": "https://github.com/jimnastic89/gt7patcher/releases/download/0.41/gt7patcher.elf",
-      "feed": "github",
-      "version": "0.41",
-      "last_update": "2026-11-22 01:18",
-      "source": "https://github.com/jimnastic89/gt7patcher/releases",
-      "description": "GT7（PPSA01317 01.710.000）运行时补丁：网页面板切换离线模式、DLC/车辆解锁、HUD 调整、货币编辑等。",
-      "id": "gt7patcher",
-      "category": "Games",
-      "icon_key": "e8403e45ab49d520ef50277a20ed210cf1d957d7e5b5a9497a054fbf60b4c090"
-    },
-    {
-      "name": "Sono",
-      "filename": "sono_v0.1.6.elf",
-      "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.6/sono_v0.1.6.elf",
-      "checksum": "bcd1deff9b5f68e787ab6eeb76d550fd605509aa26c325fca4d5f5d3039d278c",
-      "source_direct": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.6/sono_v0.1.6.elf",
-      "feed": "github",
-      "version": "v0.1.6",
-      "last_update": "2026-12-12 15:48",
-      "source": "https://github.com/diyforfun/Sono-PS5/releases",
-      "description": "用于 PS5 的极简蓝牙音频载荷：单页 Web UI 集成扫描配对、A2DP 音频串流、音质切换与日志查看，支持内置芯片与 USB 蓝牙适配器。",
-      "id": "sono",
-      "category": "Audio",
-      "icon_key": "b251d477b527c81c6798341ef9fa3df54d82d305a9881c3e237b5012b92feaf7"
-    },
-    {
-      "name": "PSStats",
-      "filename": "psstats_v0.2.0.elf",
-      "url": "https://github.com/chongchonghaoman/psstats/releases/download/v0.2.0/psstats-connect.elf",
-      "checksum": "59082331214a482dd672dda2b56e2036378732d5856465176aafdeadda314276",
-      "source_direct": "https://github.com/chongchonghaoman/psstats/releases/download/v0.2.0/psstats-connect.elf",
-      "feed": "github",
-      "version": "v0.2.0",
-      "last_update": "2026-12-04 16:02",
-      "source": "https://github.com/chongchonghaoman/psstats/releases",
-      "description": "把已越狱 PS5 的游戏时长、奖杯与游戏库封面同步到手机网页版 PSStats 的连接器（v0.3.1-rc8 测试版：自动计时同步、补记旧版漏记时长）。",
-      "id": "psstats",
-      "category": "Diagnostics",
-      "icon_key": "1e33bc301d27c62decc88f8558dcedd96dc64c3ecf521d60d7d543f012b6c058"
     }
   ],
   "github": {
     "etaHEN/etaHEN": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
+      "checked_at": "2026-12-17T06:07:18+08:00",
       "error": "",
       "entry": {
         "name": "etaHEN",
@@ -809,7 +613,7 @@
       }
     },
     "EchoStretch/kstuff-lite": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
+      "checked_at": "2026-12-17T06:07:18+08:00",
       "error": "",
       "entry": {
         "name": "kstuff-lite",
@@ -825,7 +629,7 @@
       }
     },
     "ps5-payload-dev/elfldr": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
+      "checked_at": "2026-12-17T06:07:18+08:00",
       "error": "",
       "entry": {
         "name": "elfldr",
@@ -841,7 +645,7 @@
       }
     },
     "ps5-payload-dev/ftpsrv": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
+      "checked_at": "2026-12-17T06:07:18+08:00",
       "error": "",
       "entry": {
         "name": "FTP Server",
@@ -857,7 +661,7 @@
       }
     },
     "drakmor/ftpsrv": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
+      "checked_at": "2026-12-17T06:07:18+08:00",
       "error": "",
       "entry": {
         "name": "FTP Server (drakmor)",
@@ -873,7 +677,7 @@
       }
     },
     "ps5-payload-dev/websrv": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
+      "checked_at": "2026-12-17T06:07:18+08:00",
       "error": "",
       "entry": {
         "name": "Web Server",
@@ -889,7 +693,7 @@
       }
     },
     "ps5-payload-dev/shsrv": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
+      "checked_at": "2026-12-17T06:07:18+08:00",
       "error": "",
       "entry": {
         "name": "Shell Server",
@@ -905,7 +709,7 @@
       }
     },
     "ps5-payload-dev/klogsrv": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
+      "checked_at": "2026-12-17T06:07:18+08:00",
       "error": "",
       "entry": {
         "name": "Kernel Log Server",
@@ -921,8 +725,8 @@
       }
     },
     "phantomptr/ps5upload": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "ps5upload",
         "filename": "ps5upload_v13.1.38.elf",
@@ -937,8 +741,8 @@
       }
     },
     "itsPLK/ps5-pkg-manager": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "PKG Manager",
         "filename": "pkg-manager_v1.5.1.elf",
@@ -953,8 +757,8 @@
       }
     },
     "EchoStretch/ps5-app-dumper": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "ps5-app-dumper",
         "filename": "ps5-app-dumper_v2.10.elf",
@@ -969,8 +773,8 @@
       }
     },
     "gasb07/ps4mount": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "PS4 Mount",
         "filename": "ps4-mount_v0.8.0.elf",
@@ -985,8 +789,8 @@
       }
     },
     "kerrdec97/ps5-date-time-sync": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "Date/Time Sync",
         "filename": "date-time-sync_v1.0.0.elf",
@@ -1001,8 +805,8 @@
       }
     },
     "ps5-linux/ps5-linux-loader": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "Linux Loader",
         "filename": "linux-loader_v2.5.elf",
@@ -1017,8 +821,8 @@
       }
     },
     "Marice/ps5-exporter": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "Exporter",
         "filename": "exporter_v0.3.2.elf",
@@ -1033,8 +837,8 @@
       }
     },
     "drakmor/nanoDNS": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "nanoDNS",
         "filename": "nanodns_0.4.elf",
@@ -1049,8 +853,8 @@
       }
     },
     "owendswang/ps5-web-file-manager": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "ps5-web-file-manager",
         "filename": "ps5-web-file-manager_v1.17.elf",
@@ -1065,8 +869,8 @@
       }
     },
     "itsPLK/ps5-webkit-autoloader": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "WebKit Autoloader Installer",
         "filename": "webkit-autoloader-installer_v0.9.0.elf",
@@ -1081,8 +885,8 @@
       }
     },
     "wujiezero/tom-ps5-usbnet": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "tom-ps5-usbnet",
         "filename": "tom-ps5-usbnet_v0.5.1.elf",
@@ -1097,8 +901,8 @@
       }
     },
     "seregonwar/zftpd": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "zftpd",
         "filename": "zftpd_v1.7.1.bin",
@@ -1113,8 +917,8 @@
       }
     },
     "itsPLK/pldmgr": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "Payload Manager",
         "filename": "payload-manager_v0.6.6.elf",
@@ -1129,8 +933,8 @@
       }
     },
     "gasb07/NeoEnabler": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "NeoEnabler",
         "filename": "neoenabler_v0.8.0.elf",
@@ -1145,8 +949,8 @@
       }
     },
     "illusionyy/ps-patch-system": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "ps-patch-system",
         "filename": "ps-patch-system_48007192576.elf",
@@ -1161,8 +965,8 @@
       }
     },
     "aydencharles/onionHEN": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "onionHEN",
         "filename": "onionhen_v1.0.0-beta8.elf",
@@ -1177,8 +981,8 @@
       }
     },
     "mr-Native/PSWloader": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "PSWloader",
         "filename": "pswloader_v1.3.31.elf",
@@ -1193,8 +997,8 @@
       }
     },
     "quer3q/ps5-dump-forge": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "ps5-dump-forge",
         "filename": "ps5-dump-forge_v0.6.4.elf",
@@ -1209,8 +1013,8 @@
       }
     },
     "EchoStretch/kstuff-ng": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "kstuff-ng",
         "filename": "kstuff-ng_v1.05.elf",
@@ -1225,8 +1029,8 @@
       }
     },
     "igorwojda/ps5-disk-space-analyzer": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "Disk Space Analyzer",
         "filename": "disk-space-analyzer_v1.6.2.elf",
@@ -1241,8 +1045,8 @@
       }
     },
     "earthonion/garlic-savemgr": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "garlic-savemgr",
         "filename": "garlic-savemgr_v2.0.4.elf",
@@ -1257,8 +1061,8 @@
       }
     },
     "heni0xyz/PS5Save": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "PS5Save",
         "filename": "ps5save_v4.elf",
@@ -1273,8 +1077,8 @@
       }
     },
     "Pharaoh2k/ps5debug-NG": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "ps5debug-NG",
         "filename": "ps5debug-ng_1.3.3.elf",
@@ -1289,8 +1093,8 @@
       }
     },
     "X1NONs/PrefBar": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "PrefBar",
         "filename": "prefbar_v0.4.0.elf",
@@ -1305,8 +1109,8 @@
       }
     },
     "saawant12/orbit-play-ps5": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "orbit-play-ps5",
         "filename": "orbit-play-ps5_v0.8.1.elf",
@@ -1321,8 +1125,8 @@
       }
     },
     "ZiZc3/LiveShell": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "LiveShell",
         "filename": "liveshell_v1.7.0.elf",
@@ -1337,8 +1141,8 @@
       }
     },
     "owendswang/ps5-web-browser-fullscreen": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "ps5-web-browser-fullscreen",
         "filename": "ps5-web-browser-fullscreen_v0.1b.elf",
@@ -1353,8 +1157,8 @@
       }
     },
     "drakmor/ShadowMountPlus": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "ShadowMountPlus",
         "filename": "shadowmountplus_1.7beta12.elf",
@@ -1369,8 +1173,8 @@
       }
     },
     "notmaj0r/CheatRunner": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "CheatRunner",
         "filename": "cheatrunner_v0.18.1.elf",
@@ -1385,8 +1189,8 @@
       }
     },
     "Marice/ps5-smbd": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "ps5-smbd",
         "filename": "ps5-smbd_v0.3.0.elf",
@@ -1401,8 +1205,8 @@
       }
     },
     "ghost1372/WelcomeHubActivator": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "WelcomeHubActivator",
         "filename": "welcomehubactivator_v1.2.0.elf",
@@ -1417,8 +1221,8 @@
       }
     },
     "Marice/ps5-homeassistant": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "ps5-homeassistant",
         "filename": "ps5-homeassistant_v0.3.0.elf",
@@ -1433,8 +1237,8 @@
       }
     },
     "ItsBlurf/BFpilot": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "BFpilot",
         "filename": "bfpilot_v0.4.4.elf",
@@ -1449,8 +1253,8 @@
       }
     },
     "itsPLK/PS5-Lapy-JB-Daemon": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "Lapy-JB-Daemon",
         "filename": "lapy-jb-daemon_v1.2.elf",
@@ -1465,8 +1269,8 @@
       }
     },
     "BestPig/BackPork": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "BackPork",
         "filename": "backpork_0.1.elf",
@@ -1481,8 +1285,8 @@
       }
     },
     "HSgod/ViceTuner": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "ViceTuner",
         "filename": "vicetuner_v2.4.0.elf",
@@ -1497,8 +1301,8 @@
       }
     },
     "MangoScango/ps5-account-tools": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "PS5 Account Tools",
         "filename": "ps5-account-tools_v1.2.elf",
@@ -1513,8 +1317,8 @@
       }
     },
     "Forte500/ps5-youtube-update-blocker": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "YouTube Update Blocker",
         "filename": "youtube-update-blocker_v1.0.elf",
@@ -1529,8 +1333,8 @@
       }
     },
     "quer3q/kraken-mount": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "Kraken Mount",
         "filename": "kraken-mount_v0.5.1.elf",
@@ -1545,8 +1349,8 @@
       }
     },
     "ModGames444/kraken-mount-MOD": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "Kraken Mount MOD",
         "filename": "kraken-mount-mod_0.5.1.elf",
@@ -1561,8 +1365,8 @@
       }
     },
     "jimnastic89/gt7patcher": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "GT7 Patcher",
         "filename": "gt7-patcher_0.41.elf",
@@ -1577,8 +1381,8 @@
       }
     },
     "diyforfun/Sono-PS5": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "Sono",
         "filename": "sono_v0.1.6.elf",
@@ -1593,8 +1397,8 @@
       }
     },
     "chongchonghaoman/psstats": {
-      "checked_at": "2026-12-17T06:05:28+08:00",
-      "error": "",
+      "checked_at": "2026-12-17T06:07:18+08:00",
+      "error": "HTTPError: HTTP Error 403: rate limit exceeded",
       "entry": {
         "name": "PSStats",
         "filename": "psstats_v0.2.0.elf",

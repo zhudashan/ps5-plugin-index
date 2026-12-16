@@ -74,8 +74,14 @@ def version_numbers(text):
     return tuple(int(part) for part in re.findall(r'\d+', str(text or '')))
 
 
-def github_asset(name, assets):
-    """The plugin build inside a release, not its desktop app or engine."""
+def github_asset(name, assets, pattern='', preferred=''):
+    """The plugin build inside a release, not its desktop app or engine.
+
+    When a release carries several builds (PS4 .bin vs PS5 .elf, fast vs
+    normal, zhttp vs plain), follow the official mirror's asset pattern or
+    file name first, then prefer `.elf`, so feeds never downgrade a PS5 entry
+    to a different variant with the same version.
+    """
     candidates = []
     for asset in assets if isinstance(assets, list) else []:
         if not isinstance(asset, dict):
@@ -86,12 +92,23 @@ def github_asset(name, assets):
             candidates.append(asset)
     if not candidates:
         return None
+    exact = str(preferred or '').strip().lower()
+    if exact:
+        for asset in candidates:
+            if str(asset['name']).lower() == exact:
+                return asset
+    hint = str(pattern or '').strip().lower()
+    if hint:
+        hits = [asset for asset in candidates if hint in str(asset['name']).lower()]
+        if hits:
+            candidates = hits
     key = str(name or '').strip().lower()
     if key:
-        for asset in candidates:
-            if str(asset['name']).lower().startswith(key):
-                return asset
-    return candidates[0]
+        hits = [asset for asset in candidates if str(asset['name']).lower().startswith(key)]
+        if hits:
+            candidates = hits
+    elves = [asset for asset in candidates if str(asset['name']).lower().endswith('.elf')]
+    return elves[0] if elves else candidates[0]
 
 
 def github_entry(item, releases):
@@ -101,7 +118,8 @@ def github_entry(item, releases):
         if not isinstance(release, dict) or release.get('draft'):
             continue
         tag = str(release.get('tag_name') or '').strip()
-        asset = github_asset(item.get('name'), release.get('assets'))
+        asset = github_asset(item.get('name'), release.get('assets'),
+                             item.get('asset_pattern'), item.get('asset_name'))
         if not tag or asset is None:
             continue
         published.append((version_numbers(tag), bool(release.get('prerelease')), tag, release, asset))
@@ -289,6 +307,18 @@ def main():
     logging.info('author repos derived from official entries: %d (catalog now %d)',
                  derived, len(catalog))
 
+    for item in catalog:
+        if isinstance(item, dict):
+            slot = find_slot(payloads, item)
+            if slot is not None:
+                official = payloads[slot]
+                if not item.get('asset_pattern') and official.get('asset_pattern'):
+                    item['asset_pattern'] = official['asset_pattern']
+                if not item.get('asset_name'):
+                    direct = str(official.get('source_direct') or official.get('url') or '')
+                    base = urllib.parse.urlsplit(direct).path.rsplit('/', 1)[-1]
+                    if base:
+                        item['asset_name'] = base
     feeds = {}
     problems = 0
     for item in catalog:

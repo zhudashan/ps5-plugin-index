@@ -2,8 +2,8 @@ name: Sync plugin index
 
 on:
   schedule:
-    # every 6 hours (UTC): 00:17, 06:17, 12:17, 18:17
-    - cron: '17 */6 * * *'
+    # every 3 hours (UTC): 00:17, 03:17, 06:17, ... (08:17/11:17/... Beijing)
+    - cron: '17 */3 * * *'
   workflow_dispatch:
   push:
     branches: [main]

@@ -1,7 +1,7 @@
 {
   "name": "PS5 Payloads Index (zhudashan)",
   "icons_url": "icons.json",
-  "updated_at": "2026-12-17T05:16:58+08:00",
+  "updated_at": "2026-12-17T05:27:19+08:00",
   "payloads": [
     {
       "id": "kstuff-ng",
@@ -594,6 +594,111 @@
       "icon_key": "6f211e808fe2ea7408186264fe3c7afe5f0d69b236bcb7d697f2ca48a8ddebcd"
     },
     {
+      "name": "tom-ps5-usbnet",
+      "filename": "tom-ps5-usbnet_v0.5.1.elf",
+      "url": "https://github.com/wujiezero/tom-ps5-usbnet/releases/download/v0.5.1/tom-ps5-usbnet.elf",
+      "checksum": "6fbd89f7fc693efe0c7a1d05b1bcfc7b74d3ecac0353feaf7be4a13b894d050f",
+      "source_direct": "https://github.com/wujiezero/tom-ps5-usbnet/releases/download/v0.5.1/tom-ps5-usbnet.elf",
+      "feed": "github",
+      "version": "v0.5.1",
+      "last_update": "2026-12-14 09:25",
+      "source": "https://github.com/wujiezero/tom-ps5-usbnet/releases",
+      "description": "PS5 USB 2.5G 网卡驱动与高速 HTTP 文件/管理服务（支持硬件遥测、PKG 安装、游戏注册、免 PIN 配对与离线激活/假登录 PSN）。",
+      "id": "tom-ps5-usbnet",
+      "category": "Networking",
+      "icon_key": "4264ae984daa073b4a8d4165e4452d8f840e64f764e15fba42957df1df11a061"
+    },
+    {
+      "name": "ViceTuner",
+      "filename": "vicetuner_v2.4.0.elf",
+      "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
+      "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
+      "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
+      "feed": "github",
+      "version": "v2.4.0",
+      "last_update": "2026-12-16 10:12",
+      "source": "https://github.com/HSgod/ViceTuner/releases",
+      "description": "GTA6 解锁 FPS/帧生成/VRR LFC（ViceTuner）。",
+      "id": "vice-tuner",
+      "category": "Games",
+      "icon_key": "9efb4b7f846f6c6f0e115ce8a9770538ff9920b9cbb781a0001a2ebdf807d018"
+    },
+    {
+      "name": "PS5 Account Tools",
+      "filename": "ps5-account-tools_v1.2.elf",
+      "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.2/ps5-account-tools-v1.2.elf",
+      "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a",
+      "source_direct": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.2/ps5-account-tools-v1.2.elf",
+      "feed": "github",
+      "version": "v1.2",
+      "last_update": "2026-09-19 15:29",
+      "source": "https://github.com/MangoScango/ps5-account-tools/releases",
+      "description": "离线激活插件（PS5 账号工具）。",
+      "id": "ps5-account-tools",
+      "category": "System",
+      "icon_key": "80ef8a1f90baea5cc88589543eae3e98f178408d8b4df212d283b007ddf71fd9"
+    },
+    {
+      "name": "YouTube Update Blocker",
+      "filename": "youtube-update-blocker_v1.0.elf",
+      "url": "https://github.com/Forte500/ps5-youtube-update-blocker/releases/download/v1.0/youtube-update-blocker.elf",
+      "checksum": "482bfa89f67030b8bfa600df14d6925848fdc1aa76777d49d0cb36462005cee8",
+      "source_direct": "https://github.com/Forte500/ps5-youtube-update-blocker/releases/download/v1.0/youtube-update-blocker.elf",
+      "feed": "github",
+      "version": "v1.0",
+      "last_update": "2026-11-01 20:48",
+      "source": "https://github.com/Forte500/ps5-youtube-update-blocker/releases",
+      "description": "YouTube 更新阻断器，加载后版本号显示 999。",
+      "id": "youtube-update-blocker",
+      "category": "System",
+      "icon_key": "c26f15042278e695e414ba47fd6df11221e2d5054715e58be15dd99e5624586d"
+    },
+    {
+      "name": "Kraken Mount",
+      "filename": "kraken-mount_v0.5.1.elf",
+      "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
+      "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
+      "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
+      "feed": "github",
+      "version": "v0.5.1",
+      "last_update": "2026-12-14 15:24",
+      "source": "https://github.com/quer3q/kraken-mount/releases",
+      "description": "极简 PS5 游戏挂载：支持 FPKG (.pkg)、文件夹、zstd/LZ4 压缩包。",
+      "id": "kraken-mount",
+      "category": "Games",
+      "icon_key": "c2c9737f849e68cdfc768640bdcb05a678c8db6ad8129460f1522add90ca4a2a"
+    },
+    {
+      "name": "Kraken Mount MOD",
+      "filename": "kraken-mount-mod_0.5.1.elf",
+      "url": "https://github.com/ModGames444/kraken-mount-MOD/releases/download/0.5.1/kraken-mount.MOD.0.5.1.elf",
+      "checksum": "c32ac44d1fb3a55074165b79767394d64e846c8cad31f46959bc8ca4d0a4d8cc",
+      "source_direct": "https://github.com/ModGames444/kraken-mount-MOD/releases/download/0.5.1/kraken-mount.MOD.0.5.1.elf",
+      "feed": "github",
+      "version": "0.5.1",
+      "last_update": "2026-12-15 01:52",
+      "source": "https://github.com/ModGames444/kraken-mount-MOD/releases",
+      "description": "Kraken Mount 改进版：含文件管理器、遥测与 ampr-emu-ng 0.5.7。",
+      "id": "kraken-mount-mod",
+      "category": "Games",
+      "icon_key": "2640b18136f3d55b7e75bb545dc1c88607a5d97b450470d4db40d9d6df1e3d42"
+    },
+    {
+      "name": "GT7 Patcher",
+      "filename": "gt7-patcher_0.41.elf",
+      "url": "https://github.com/jimnastic89/gt7patcher/releases/download/0.41/gt7patcher.elf",
+      "checksum": "4f9902f4bda459b782b6bcd82b0232f36996dfa2f9b8c8d1d1d81edccaa97d6f",
+      "source_direct": "https://github.com/jimnastic89/gt7patcher/releases/download/0.41/gt7patcher.elf",
+      "feed": "github",
+      "version": "0.41",
+      "last_update": "2026-11-22 01:18",
+      "source": "https://github.com/jimnastic89/gt7patcher/releases",
+      "description": "GT7（PPSA01317 01.710.000）运行时补丁：网页面板切换离线模式、DLC/车辆解锁、HUD 调整、货币编辑等。",
+      "id": "gt7patcher",
+      "category": "Games",
+      "icon_key": "e8403e45ab49d520ef50277a20ed210cf1d957d7e5b5a9497a054fbf60b4c090"
+    },
+    {
       "name": "Sono",
       "filename": "sono_v0.1.6.elf",
       "url": "https://github.com/diyforfun/Sono-PS5/releases/download/v0.1.6/sono_v0.1.6.elf",
@@ -626,7 +731,7 @@
   ],
   "github": {
     "phantomptr/ps5upload": {
-      "checked_at": "2026-12-17T05:16:58+08:00",
+      "checked_at": "2026-12-17T05:27:19+08:00",
       "error": "",
       "entry": {
         "name": "ps5upload",
@@ -641,8 +746,120 @@
         "description": ""
       }
     },
+    "wujiezero/tom-ps5-usbnet": {
+      "checked_at": "2026-12-17T05:27:19+08:00",
+      "error": "",
+      "entry": {
+        "name": "tom-ps5-usbnet",
+        "filename": "tom-ps5-usbnet_v0.5.1.elf",
+        "url": "https://github.com/wujiezero/tom-ps5-usbnet/releases/download/v0.5.1/tom-ps5-usbnet.elf",
+        "checksum": "6fbd89f7fc693efe0c7a1d05b1bcfc7b74d3ecac0353feaf7be4a13b894d050f",
+        "source_direct": "https://github.com/wujiezero/tom-ps5-usbnet/releases/download/v0.5.1/tom-ps5-usbnet.elf",
+        "feed": "github",
+        "version": "v0.5.1",
+        "last_update": "2026-12-14 09:25",
+        "source": "https://github.com/wujiezero/tom-ps5-usbnet/releases",
+        "description": ""
+      }
+    },
+    "HSgod/ViceTuner": {
+      "checked_at": "2026-12-17T05:27:19+08:00",
+      "error": "",
+      "entry": {
+        "name": "ViceTuner",
+        "filename": "vicetuner_v2.4.0.elf",
+        "url": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
+        "checksum": "4968bdd65278db03db7699e10f77ea6de38fb7e1fc90ddac34fae17d60ab0a98",
+        "source_direct": "https://github.com/HSgod/ViceTuner/releases/download/v2.4.0/ViceTuner_v2.4.0.elf",
+        "feed": "github",
+        "version": "v2.4.0",
+        "last_update": "2026-12-16 10:12",
+        "source": "https://github.com/HSgod/ViceTuner/releases",
+        "description": ""
+      }
+    },
+    "MangoScango/ps5-account-tools": {
+      "checked_at": "2026-12-17T05:27:19+08:00",
+      "error": "",
+      "entry": {
+        "name": "PS5 Account Tools",
+        "filename": "ps5-account-tools_v1.2.elf",
+        "url": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.2/ps5-account-tools-v1.2.elf",
+        "checksum": "2e1402d8c088afda55280b28fcc66ccb870528ec948d10ea586088f60f723f2a",
+        "source_direct": "https://github.com/MangoScango/ps5-account-tools/releases/download/v1.2/ps5-account-tools-v1.2.elf",
+        "feed": "github",
+        "version": "v1.2",
+        "last_update": "2026-09-19 15:29",
+        "source": "https://github.com/MangoScango/ps5-account-tools/releases",
+        "description": ""
+      }
+    },
+    "Forte500/ps5-youtube-update-blocker": {
+      "checked_at": "2026-12-17T05:27:19+08:00",
+      "error": "",
+      "entry": {
+        "name": "YouTube Update Blocker",
+        "filename": "youtube-update-blocker_v1.0.elf",
+        "url": "https://github.com/Forte500/ps5-youtube-update-blocker/releases/download/v1.0/youtube-update-blocker.elf",
+        "checksum": "482bfa89f67030b8bfa600df14d6925848fdc1aa76777d49d0cb36462005cee8",
+        "source_direct": "https://github.com/Forte500/ps5-youtube-update-blocker/releases/download/v1.0/youtube-update-blocker.elf",
+        "feed": "github",
+        "version": "v1.0",
+        "last_update": "2026-11-01 20:48",
+        "source": "https://github.com/Forte500/ps5-youtube-update-blocker/releases",
+        "description": ""
+      }
+    },
+    "quer3q/kraken-mount": {
+      "checked_at": "2026-12-17T05:27:19+08:00",
+      "error": "",
+      "entry": {
+        "name": "Kraken Mount",
+        "filename": "kraken-mount_v0.5.1.elf",
+        "url": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
+        "checksum": "7afb715058e9dbf4c82b1d5523bac1a7a2d624812a85339c3375677ae79de642",
+        "source_direct": "https://github.com/quer3q/kraken-mount/releases/download/v0.5.1/kraken-mount.elf",
+        "feed": "github",
+        "version": "v0.5.1",
+        "last_update": "2026-12-14 15:24",
+        "source": "https://github.com/quer3q/kraken-mount/releases",
+        "description": ""
+      }
+    },
+    "ModGames444/kraken-mount-MOD": {
+      "checked_at": "2026-12-17T05:27:19+08:00",
+      "error": "",
+      "entry": {
+        "name": "Kraken Mount MOD",
+        "filename": "kraken-mount-mod_0.5.1.elf",
+        "url": "https://github.com/ModGames444/kraken-mount-MOD/releases/download/0.5.1/kraken-mount.MOD.0.5.1.elf",
+        "checksum": "c32ac44d1fb3a55074165b79767394d64e846c8cad31f46959bc8ca4d0a4d8cc",
+        "source_direct": "https://github.com/ModGames444/kraken-mount-MOD/releases/download/0.5.1/kraken-mount.MOD.0.5.1.elf",
+        "feed": "github",
+        "version": "0.5.1",
+        "last_update": "2026-12-15 01:52",
+        "source": "https://github.com/ModGames444/kraken-mount-MOD/releases",
+        "description": ""
+      }
+    },
+    "jimnastic89/gt7patcher": {
+      "checked_at": "2026-12-17T05:27:19+08:00",
+      "error": "",
+      "entry": {
+        "name": "GT7 Patcher",
+        "filename": "gt7-patcher_0.41.elf",
+        "url": "https://github.com/jimnastic89/gt7patcher/releases/download/0.41/gt7patcher.elf",
+        "checksum": "4f9902f4bda459b782b6bcd82b0232f36996dfa2f9b8c8d1d1d81edccaa97d6f",
+        "source_direct": "https://github.com/jimnastic89/gt7patcher/releases/download/0.41/gt7patcher.elf",
+        "feed": "github",
+        "version": "0.41",
+        "last_update": "2026-11-22 01:18",
+        "source": "https://github.com/jimnastic89/gt7patcher/releases",
+        "description": ""
+      }
+    },
     "diyforfun/Sono-PS5": {
-      "checked_at": "2026-12-17T05:16:58+08:00",
+      "checked_at": "2026-12-17T05:27:19+08:00",
       "error": "",
       "entry": {
         "name": "Sono",
@@ -658,7 +875,7 @@
       }
     },
     "chongchonghaoman/psstats": {
-      "checked_at": "2026-12-17T05:16:58+08:00",
+      "checked_at": "2026-12-17T05:27:19+08:00",
       "error": "",
       "entry": {
         "name": "PSStats",

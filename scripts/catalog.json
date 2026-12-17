@@ -745,6 +745,22 @@
       "github": "chongchonghaoman/psstats",
       "icon_key": "1e33bc301d27c62decc88f8558dcedd96dc64c3ecf521d60d7d543f012b6c058",
       "details_url": "readmes/psstats.md"
+    },
+    {
+      "id": "kstuff-ng-p2k",
+      "name": "kstuff-ng-p2k",
+      "filename": "kstuff-ng-p2k_v1.05-p2k.2.elf",
+      "url": "http://192.168.2.4:8080/payloads/kstuff-ng-p2k_v1.05-p2k.2.elf",
+      "version": "v1.05-p2k.2",
+      "category": "System",
+      "description": "Pharaoh2k 维护的 kstuff-ng 分支：内核/壳层补丁，支持 FPKG 假包与 FSELF 加载、休眠恢复，固件 1.00–13.60（需已有漏洞与加载器）。",
+      "author": "Pharaoh2k",
+      "checksum": "a0829f2e26d8615cb34d033c101d118f03894a15d611f034ac0b1b0962817af5",
+      "icon_key": "bfb17e40ad9e638c1eaae93bc8d9a336dab35fd51eaeb7251f122e0b1fd53f8b",
+      "size": 2004288,
+      "last_update": "2026-12-17",
+      "upstream": "kstuff-ng-p2k",
+      "github": "Pharaoh2k/kstuff-ng-p2k"
     }
   ],
   "icons_url": "icons.json",

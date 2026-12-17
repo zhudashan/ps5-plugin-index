@@ -41,6 +41,10 @@ GITHUB_FEED = 'github'
 UA = {'User-Agent': 'ps5-index-sync/2.0 (+https://github.com/zhudashan/ps5-plugin-index)'}
 TZ = datetime.timezone(datetime.timedelta(hours=8))
 MIRROR_MARK = '/itsPLK/ps5-payloads-mirror/'
+# Official mirror still points at a renamed repo; redirect to its new home.
+REPO_RENAMES = {
+    'itsPLK/ps5-payload-manager': 'itsPLK/pldmgr',
+}
 
 _DIGEST = re.compile(r'[0-9a-f]{64}\Z')
 _FILENAME = re.compile(r'[A-Za-z0-9][A-Za-z0-9._-]{0,120}\.(?:elf|bin)\Z', re.IGNORECASE)
@@ -201,6 +205,14 @@ def fingerprint(payloads, feeds):
 
 def own_address(entry):
     """Point a mirrored entry at the project's own GitHub release asset."""
+    # Apply repo renames to every GitHub URL so download/source links agree
+    # with the feed slug (e.g. ps5-payload-manager -> pldmgr).
+    for key in ('url', 'source_direct', 'source'):
+        value = str(entry.get(key) or '')
+        for old, new in REPO_RENAMES.items():
+            value = value.replace('github.com/' + old, 'github.com/' + new)
+        if value:
+            entry[key] = value
     direct = str(entry.get('source_direct') or '')
     parts = urllib.parse.urlsplit(direct)
     if parts.scheme == 'https' and parts.netloc == 'github.com' and MIRROR_MARK not in direct:
@@ -225,6 +237,10 @@ def slug_from_entry(entry):
 def find_slot(payloads, item):
     pid = str(item.get('id') or '')
     name = str(item.get('name') or '').lower()
+    # Match by GitHub repo too: official slug entries and catalog friendly
+    # entries share owner/repo but differ in id/name; without this they are
+    # appended as a second, duplicate payload for the same repository.
+    item_slug = slugify(item.get('github')) or slug_from_entry(item)
     for i, entry in enumerate(payloads):
         if not isinstance(entry, dict):
             continue
@@ -232,6 +248,10 @@ def find_slot(payloads, item):
             return i
         if name and str(entry.get('name') or '').lower() == name:
             return i
+        if item_slug:
+            entry_slug = slugify(entry.get('github')) or slug_from_entry(entry)
+            if entry_slug and entry_slug.lower() == item_slug.lower():
+                return i
     return None
 
 

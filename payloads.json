@@ -1,34 +1,35 @@
 {
   "name": "PS5 Payloads Index (zhudashan)",
   "icons_url": "icons.json",
-  "updated_at": "2026-12-24T18:16:30+08:00",
+  "updated_at": "2026-12-25T02:42:41+08:00",
   "payloads": [
     {
       "id": "pswloader",
       "name": "PSWloader",
-      "filename": "PSWloader_v1.4.1.elf",
-      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.1/PSWloader.elf",
+      "filename": "pswloader_v1.4.11.elf",
+      "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.11/PSWloader.elf",
       "source": "https://github.com/mr-Native/PSWloader/releases",
-      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.1/PSWloader.elf",
+      "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.11/PSWloader.elf",
       "description": "Boots a custom UEFI to run Windows 11 natively on PS5",
-      "last_update": "2026-12-24",
-      "version": "v1.4.1",
+      "last_update": "2026-12-24 13:42",
+      "version": "v1.4.11",
       "category": "Loaders",
-      "checksum": "96e3887d7201667f8348b8c3c8bb2c593a7ea3f444fb8c4804b32997cf257cca",
-      "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65"
+      "checksum": "dff41a6b5b1873e7ca89ae40be20ca084e3d6114f05398aa8ea9d6e8cd5c02d1",
+      "icon_key": "332eb4f66315c3a1c74c98dac1ee0ca91783d4afb61854f2d0c83f107f2d0f65",
+      "feed": "github"
     },
     {
       "id": "ps5upload",
       "name": "ps5upload",
-      "filename": "ps5upload_v14.0.0.elf",
-      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
+      "filename": "ps5upload_v14.0.1.elf",
+      "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
       "source": "https://github.com/phantomptr/ps5upload/releases",
-      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
+      "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
       "description": "Fast, reliable transfers from your computer to your PS5 (requires PC app)",
-      "last_update": "2026-12-24 05:54",
-      "version": "v14.0.0",
+      "last_update": "2026-12-24 13:26",
+      "version": "v14.0.1",
       "category": "Networking & Servers",
-      "checksum": "7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0",
+      "checksum": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
       "icon_key": "8659496467090d2a8b6c7b1a6887702cc15d5b1be3ca05aee99f2b7c382244b0",
       "feed": "github"
     },
@@ -747,7 +748,7 @@
   ],
   "github": {
     "etaHEN/etaHEN": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "etaHEN",
@@ -763,7 +764,7 @@
       }
     },
     "EchoStretch/kstuff-lite": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "kstuff-lite",
@@ -779,7 +780,7 @@
       }
     },
     "ps5-payload-dev/elfldr": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "elfldr",
@@ -795,7 +796,7 @@
       }
     },
     "ps5-payload-dev/ftpsrv": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "FTP Server",
@@ -811,7 +812,7 @@
       }
     },
     "drakmor/ftpsrv": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "FTP Server (drakmor)",
@@ -827,7 +828,7 @@
       }
     },
     "ps5-payload-dev/websrv": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Web Server",
@@ -843,7 +844,7 @@
       }
     },
     "ps5-payload-dev/shsrv": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Shell Server",
@@ -859,7 +860,7 @@
       }
     },
     "ps5-payload-dev/klogsrv": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Kernel Log Server",
@@ -875,23 +876,23 @@
       }
     },
     "phantomptr/ps5upload": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "ps5upload",
-        "filename": "ps5upload_v14.0.0.elf",
-        "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
-        "checksum": "7e4d2c5f35ce043d664580af557448ed857df629391e475b083be454f498d0e0",
-        "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.0/ps5upload-14.0.0.elf",
+        "filename": "ps5upload_v14.0.1.elf",
+        "url": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
+        "checksum": "25f2c252198eebcd713c2d23c0a9b4ae771e9567c79091ff0fa9872d0fdb5a28",
+        "source_direct": "https://github.com/phantomptr/ps5upload/releases/download/v14.0.1/ps5upload-14.0.1.elf",
         "feed": "github",
-        "version": "v14.0.0",
-        "last_update": "2026-12-24 05:54",
+        "version": "v14.0.1",
+        "last_update": "2026-12-24 13:26",
         "source": "https://github.com/phantomptr/ps5upload/releases",
         "description": ""
       }
     },
     "itsPLK/ps5-pkg-manager": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "PKG Manager",
@@ -907,7 +908,7 @@
       }
     },
     "EchoStretch/ps5-app-dumper": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "ps5-app-dumper",
@@ -923,7 +924,7 @@
       }
     },
     "gasb07/ps4mount": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "PS4 Mount",
@@ -939,7 +940,7 @@
       }
     },
     "kerrdec97/ps5-date-time-sync": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Date/Time Sync",
@@ -955,7 +956,7 @@
       }
     },
     "ps5-linux/ps5-linux-loader": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Linux Loader",
@@ -971,7 +972,7 @@
       }
     },
     "Marice/ps5-exporter": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Exporter",
@@ -987,7 +988,7 @@
       }
     },
     "drakmor/nanoDNS": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "nanoDNS",
@@ -1003,7 +1004,7 @@
       }
     },
     "owendswang/ps5-web-file-manager": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "ps5-web-file-manager",
@@ -1019,7 +1020,7 @@
       }
     },
     "itsPLK/ps5-webkit-autoloader": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "WebKit Autoloader Installer",
@@ -1035,7 +1036,7 @@
       }
     },
     "wujiezero/tom-ps5-usbnet": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "tom-ps5-usbnet",
@@ -1051,7 +1052,7 @@
       }
     },
     "itsPLK/pldmgr": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Payload Manager",
@@ -1067,7 +1068,7 @@
       }
     },
     "gasb07/NeoEnabler": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "NeoEnabler",
@@ -1083,7 +1084,7 @@
       }
     },
     "illusionyy/ps-patch-system": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "ps-patch-system",
@@ -1099,7 +1100,7 @@
       }
     },
     "aydencharles/onionHEN": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "onionHEN",
@@ -1115,23 +1116,23 @@
       }
     },
     "mr-Native/PSWloader": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "PSWloader",
-        "filename": "pswloader_v1.4.1.elf",
-        "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.1/PSWloader.elf",
-        "checksum": "96e3887d7201667f8348b8c3c8bb2c593a7ea3f444fb8c4804b32997cf257cca",
-        "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.1/PSWloader.elf",
+        "filename": "pswloader_v1.4.11.elf",
+        "url": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.11/PSWloader.elf",
+        "checksum": "dff41a6b5b1873e7ca89ae40be20ca084e3d6114f05398aa8ea9d6e8cd5c02d1",
+        "source_direct": "https://github.com/mr-Native/PSWloader/releases/download/v1.4.11/PSWloader.elf",
         "feed": "github",
-        "version": "v1.4.1",
-        "last_update": "2026-12-24 01:00",
+        "version": "v1.4.11",
+        "last_update": "2026-12-24 13:42",
         "source": "https://github.com/mr-Native/PSWloader/releases",
         "description": ""
       }
     },
     "quer3q/ps5-dump-forge": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "ps5-dump-forge",
@@ -1147,7 +1148,7 @@
       }
     },
     "EchoStretch/kstuff-ng": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "kstuff-ng",
@@ -1163,7 +1164,7 @@
       }
     },
     "igorwojda/ps5-disk-space-analyzer": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Disk Space Analyzer",
@@ -1179,7 +1180,7 @@
       }
     },
     "earthonion/garlic-savemgr": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "garlic-savemgr",
@@ -1195,7 +1196,7 @@
       }
     },
     "heni0xyz/PS5Save": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "PS5Save",
@@ -1211,7 +1212,7 @@
       }
     },
     "Pharaoh2k/ps5debug-NG": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "ps5debug-NG",
@@ -1227,7 +1228,7 @@
       }
     },
     "X1NONs/PrefBar": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "PrefBar",
@@ -1243,7 +1244,7 @@
       }
     },
     "saawant12/orbit-play-ps5": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "orbit-play-ps5",
@@ -1259,7 +1260,7 @@
       }
     },
     "ZiZc3/LiveShell": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "LiveShell",
@@ -1275,7 +1276,7 @@
       }
     },
     "owendswang/ps5-web-browser-fullscreen": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "ps5-web-browser-fullscreen",
@@ -1291,7 +1292,7 @@
       }
     },
     "drakmor/ShadowMountPlus": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "ShadowMountPlus",
@@ -1307,7 +1308,7 @@
       }
     },
     "notmaj0r/CheatRunner": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "CheatRunner",
@@ -1323,7 +1324,7 @@
       }
     },
     "Marice/ps5-smbd": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "ps5-smbd",
@@ -1339,7 +1340,7 @@
       }
     },
     "ghost1372/WelcomeHubActivator": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "WelcomeHubActivator",
@@ -1355,7 +1356,7 @@
       }
     },
     "Marice/ps5-homeassistant": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "ps5-homeassistant",
@@ -1371,7 +1372,7 @@
       }
     },
     "ItsBlurf/BFpilot": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "BFpilot",
@@ -1387,7 +1388,7 @@
       }
     },
     "itsPLK/PS5-Lapy-JB-Daemon": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Lapy-JB-Daemon",
@@ -1403,7 +1404,7 @@
       }
     },
     "BestPig/BackPork": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "BackPork",
@@ -1419,7 +1420,7 @@
       }
     },
     "HSgod/ViceTuner": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "ViceTuner",
@@ -1435,7 +1436,7 @@
       }
     },
     "MangoScango/ps5-account-tools": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "PS5 Account Tools",
@@ -1451,7 +1452,7 @@
       }
     },
     "Forte500/ps5-youtube-update-blocker": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "YouTube Update Blocker",
@@ -1467,7 +1468,7 @@
       }
     },
     "quer3q/kraken-mount": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Kraken Mount",
@@ -1483,7 +1484,7 @@
       }
     },
     "ModGames444/kraken-mount-MOD": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Kraken Mount MOD",
@@ -1499,7 +1500,7 @@
       }
     },
     "jimnastic89/gt7patcher": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "GT7 Patcher",
@@ -1515,7 +1516,7 @@
       }
     },
     "diyforfun/Sono-PS5": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "Sono",
@@ -1531,7 +1532,7 @@
       }
     },
     "chongchonghaoman/psstats": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "PSStats",
@@ -1547,7 +1548,7 @@
       }
     },
     "Pharaoh2k/kstuff-ng-p2k": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "kstuff-ng-p2k",
@@ -1563,7 +1564,7 @@
       }
     },
     "seregonwar/zftpd": {
-      "checked_at": "2026-12-24T18:16:30+08:00",
+      "checked_at": "2026-12-25T02:42:41+08:00",
       "error": "",
       "entry": {
         "name": "zftpd",
